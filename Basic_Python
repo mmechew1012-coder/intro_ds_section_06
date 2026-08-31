@@ -1,0 +1,578 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "255c1a07-a09c-45ab-afd3-7d09971d150b",
+   "metadata": {},
+   "source": [
+    "# Integers\n",
+    "type (2)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ed433af3-883e-4498-b470-c6c0fac0eddb",
+   "metadata": {},
+   "source": [
+    "int"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6740c26a-1552-4011-b9fa-61d34eb68c94",
+   "metadata": {},
+   "source": [
+    "type (3-7)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a31b218a-5ed6-4147-9019-3a317f13fef8",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "int"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "379ba6fe-2df7-47df-96fd-536b272849e5",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "type (17/4)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "08fea51b-d8d3-4cda-82c5-204a75d1c588",
+   "metadata": {},
+   "source": [
+    "float"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "aa5e5684-9854-46e6-9961-108fc8826b4f",
+   "metadata": {},
+   "source": [
+    "type(2.0)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9e548b11-9539-4cb7-a9de-ccd71265cc3a",
+   "metadata": {},
+   "source": [
+    "Strings"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "48fbcf12-c85f-49f8-be5e-6caa6f35d376",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "'123123'"
+      ]
+     },
+     "execution_count": 3,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "'123'+'123'"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c7662c01-41e2-424c-93a7-2c902935eef7",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "str"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "dd89b975-0770-447b-82dd-09fcec041058",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "str"
+      ]
+     },
+     "execution_count": 5,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "type (\" \")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "23a78a39-be83-45a3-bab4-96e2170c1e4a",
+   "metadata": {},
+   "source": [
+    "# Variable Assignment"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "761958f3-0c92-42fa-8d1e-c1d727281770",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [],
+   "source": [
+    "age = 99"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1bfdd5ef-7848-4b17-b026-1a1f63d92a96",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "99 = age # Do not "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1fd80f17-e988-4bd0-ae7b-457f27277f7b",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "123salary = 1_000_000"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "5d84b1dc-b996-416e-8f10-544e704accef",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [],
+   "source": [
+    "salary123 = 1_000_000"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "c007436f-6742-475e-a4af-76abf6e0bfdf",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "NameError",
+     "evalue": "name 'salary123' is not defined",
+     "output_type": "error",
+     "traceback": [
+      "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+      "\u001b[31mNameError\u001b[39m                                 Traceback (most recent call last)",
+      "\u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[7]\u001b[39m\u001b[32m, line 1\u001b[39m\n\u001b[32m----> \u001b[39m\u001b[32m1\u001b[39m type(salary123)\n",
+      "\u001b[31mNameError\u001b[39m: name 'salary123' is not defined"
+     ]
+    }
+   ],
+   "source": [
+    "type(salary123)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "de299e2c-c81e-450f-8d4b-f563eb460ffa",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "1267650600228229401496703205376"
+      ]
+     },
+     "execution_count": 8,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "2**100"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "b897e09e-da89-4e99-b7ea-dbd0feb9c21a",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [],
+   "source": [
+    "my_salary = 2*200"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "31cb3acc-b912-4997-a25e-37c119dc49ba",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "400"
+      ]
+     },
+     "execution_count": 12,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "my_salary "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "143a6cc8-9857-4f56-9311-a6829d4a1130",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [
+    {
+     "ename": "SyntaxError",
+     "evalue": "invalid syntax (2853761090.py, line 1)",
+     "output_type": "error",
+     "traceback": [
+      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[10]\u001b[39m\u001b[32m, line 1\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31mmy salary =\u001b[39m\n       ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m invalid syntax\n"
+     ]
+    }
+   ],
+   "source": [
+    "my salary ="
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "1598ede7-fa98-4053-abd5-ac9dc140c156",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "SyntaxError",
+     "evalue": "invalid syntax (207179689.py, line 1)",
+     "output_type": "error",
+     "traceback": [
+      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[13]\u001b[39m\u001b[32m, line 1\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31mclass = 23\u001b[39m\n          ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m invalid syntax\n"
+     ]
+    }
+   ],
+   "source": [
+    "class = 23"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "0a550992-5bfc-493f-91ef-6c1eda1e16a9",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "SyntaxError",
+     "evalue": "invalid syntax (1552525891.py, line 1)",
+     "output_type": "error",
+     "traceback": [
+      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[14]\u001b[39m\u001b[32m, line 1\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31mif = 23\u001b[39m\n       ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m invalid syntax\n"
+     ]
+    }
+   ],
+   "source": [
+    "if = 23"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "8f559c30-c1e1-4633-be87-a25a6038d032",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "SyntaxError",
+     "evalue": "invalid syntax (4052195488.py, line 1)",
+     "output_type": "error",
+     "traceback": [
+      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[15]\u001b[39m\u001b[32m, line 1\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31mfor = 45\u001b[39m\n        ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m invalid syntax\n"
+     ]
+    }
+   ],
+   "source": [
+    "for = 45"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6049c151-4242-4e52-afac-a14fe2384720",
+   "metadata": {},
+   "source": [
+    "# Strings methods "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "934c6644-59e0-470c-9e90-09f5945f9fe1",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [],
+   "source": [
+    "name = \"Musa\""
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "28558ab1-481c-4d43-887b-0f6e85869ac8",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "str"
+      ]
+     },
+     "execution_count": 18,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "type(name)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "f6fa6562-917c-476c-b1b2-deb4871310b3",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [],
+   "source": [
+    "# lower()\n",
+    "name.lower()"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "0249becf-65f0-4f92-96d8-fa74e944bd7a",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "'musa'"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8a6733cf-58ad-4e9a-b3c6-52fceeb0cead",
+   "metadata": {},
+   "source": [
+    "# upper()\n",
+    "name.upper()"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "8ce81086-aaa7-4b50-927a-8ba24f04cbf0",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "'MUSA'"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "30facbf3-38e1-45cc-94da-2066ef10ab6d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "name.title()"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1b9bd6fc-aa4b-4e0d-8fe1-b86b60ce900d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "'Musa'"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "24eef9db-3c21-44b8-b109-f85440976277",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Len method\n",
+    "full_name = \"  Moussa   Doumbia"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "8f9f71eb-b9b2-4e32-be65-6cecdfd3d069",
+   "metadata": {
+    "jupyter": {
+     "source_hidden": true
+    }
+   },
+   "outputs": [],
+   "source": [
+    "len(full_name)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "538add94-de20-4c6f-8eeb-5f0240556473",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "32"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "11915991-3039-4895-873a-916add60fbc5",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# left stripe()\n",
+    "left_name = full_name.lstrip()\n",
+    "len(left_name)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b9dea7ed-dc74-4a20-b745-21aecda8c9a7",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "17"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "902d30d7-4d70-4e29-b36c-ad3c2bfe8bf1",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "right_name = full_name.rstrip()"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "f7dc84ae-dc22-475d-8b18-3f8b4c9139b4",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "len(name)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "f46efcaa-4a9d-4fbc-8a74-49e2be79b235",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "17"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "95dcb446-8d05-4e8a-b1c0-e07243577d00",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.6"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
